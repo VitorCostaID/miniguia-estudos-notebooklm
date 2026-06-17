@@ -6,7 +6,7 @@ Um estudo sobre o desempenho, e melhor forma de uso da ferramenta do google.
 > Assunto: Maximizadores da hipertrofia muscular
 
 #### Objetivo específico
-Descobrir os principais fatores que geram a maior hipertrofia muscular.
+Descobrir a melhor forma de extrair as informações com o NotebookLM, através da busca dos principais fatores que geram a maior hipertrofia muscular.
 
 #### Fontes utilizadas
 
@@ -18,10 +18,10 @@ Descobrir os principais fatores que geram a maior hipertrofia muscular.
 
 #### Perguntas
 
-P1
+__P1__
 > Quais são os principais mecanismos biológicos que causam a hipertrofia muscular?
 
-R1
+__R1__
 ```
 A hipertrofia muscular, caracterizada pelo aumento da massa muscular esquelética, é um processo complexo impulsionado por mecanismos biológicos e moleculares específicos que respondem ao treinamento de força
 
@@ -48,10 +48,10 @@ O IGF-1, em particular, possui uma isoforma chamada MGF (fator de crescimento me
 Em termos fisiológicos fundamentais, a hipertrofia ocorre quando a síntese de proteína muscular excede a degradação proteica, resultando em um balanço proteico líquido positivo. As fontes também distinguem entre a hipertrofia miofibrilar (aumento do tamanho e número das miofibrilas) e a sarcoplasmática (aumento dos elementos não contráteis e fluidos no músculo).
 ```
 
-P2
+__P2__
 > Como aplicar esses conceitos a um treino de hipertrofia?
 
-R2
+__R2__
 ```
  Volume e Frequência de Treino
 
@@ -102,3 +102,7 @@ Cadências extremamente lentas (>10s) devem ser evitadas
 
 Conclusão Prática: Um treino ideal combina o uso de cargas que desafiem o músculo, execução controlada priorizando o alongamento, volume acumulado de pelo menos 10 séries semanais por músculo e a variação de exercícios para garantir o recrutamento de todas as fibras
 ```
+
+### Resultados
+
+O NotebookLM trouxe bons resultados com somente duas perguntas diretas. Trazendo fontes para cada tópico, embasando suas respostas. Tornando o NotebookLM uma das IAs mais fidedígnas em questão de acurácia, excepcionalmente se você inserir boas fontes.
